@@ -4,7 +4,7 @@
 
 * [[Tutorials|Tutorials]]
 * [Raw on Google Group](https://groups.google.com/raw)
-* [Visual Models](/raw/public/charts)
+* [Visual Models](/densitydesign/raw/tree/master/public/charts)
 * [Release Notes](/densitydesign/raw/releases)
 
 ## Browser Support
