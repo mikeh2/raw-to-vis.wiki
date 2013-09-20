@@ -9,7 +9,7 @@
 
 ## Browser Support
 
-D3 supports so-called “modern” browsers, which generally means everything _except_ IE8 and below. D3 is tested against Firefox, Chrome (Chromium), Safari (WebKit). IE9 still has some bugs.
+Raw supports so-called “modern” browsers, which generally means everything _except_ IE8 and below. D3 is tested against Firefox, Chrome (Chromium), Safari (WebKit). IE9 still has some bugs.
 
 ## Installing
 
