@@ -2,7 +2,7 @@ If you have questions and you can’t find an answer here, please go to our [Goo
 
 ###What format should I use for my data?
 
-Raw needs simple data formats. You can upload [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) in plain-text form. You just have to copy and paste them from spreadsheets or  text files and you’ll be ready to visualize it. Otherwise, you can directly drop the files in! See the sample data as an example of formats.
+Raw needs simple data formats. You can upload [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) in plain-text form. You just have to copy and paste them from spreadsheets or  text files and you’ll be ready to visualize them. Otherwise, you can directly drop the files in! See the sample data as an example of formats.
 
 ###What about json, xml or other formats?
 
@@ -15,6 +15,10 @@ You can use well-formed JSON format only if it represents an array of objects, l
 	]
 
 If your JSON is not an array of objects or you have other data formats, like XML, we suggest to use [Open Refine](http://openrefine.org/) to export them in the right way.
+
+###Why can't I find pie charts, histograms or line charts on Raw?
+
+Well, we focus on those layouts you can not (easily) create with other tools. However, if you REALLY want pie charts, you can visit this [link](http://lmgtfy.com/?q=how+to+do+pie+charts+in+illustrator).
 
 ###Raw says there is something wrong with my data…
 
@@ -50,7 +54,7 @@ The sample data we provide are just interesting dataset to let you explore the l
 
 ###Can I publish the visualizations I do with Raw?
 
-Of course! You are completely free to share, publish and modify the visualizations produced with Raw. We would appreciate if you share with us your amazing works or researches done using Raw.
+Of course! You are completely free to share, publish and modify the visualizations produced with Raw. We would appreciate if you share with us your amazing work done using Raw.
 
 ###Should I credit Raw or you, guys?
 
