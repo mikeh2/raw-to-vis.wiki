@@ -48,9 +48,6 @@ Yes, Raw is intended to be open and extensible so you can add your custom layout
 
 Great! You found one! We’d love to know more about it. Open a new [issue](https://github.com/densitydesign/raw/issues) here on GitHub or create a new topic on our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw) or and we will solve it as soon as possible. Thanks!
 
-###Where do the sample data in Raw come from?
-
-The sample data we provide are just interesting dataset to let you explore the layouts. All the data are under CC-BY-SA license and you can find more information about them here (link).
 
 ###Can I publish the visualizations I do with Raw?
 
