@@ -7,6 +7,7 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 
 **Raw** is also highly customizable and extensible, accepting new custom layouts defined by users. For more information about how to add or edit layouts, see the Documentation section.
 
+##Resources
 
 * [[FAQs]]
 * [[Developer Guide]]
