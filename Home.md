@@ -10,22 +10,20 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 ##Resources
 
 * [[FAQs]]
+* [[Tutorials]]
 * [[Developer Guide]]
 
 
-##Installing
+##Installation
+If you want to run your instance of Raw locally on your machine, be sure you have the following requirements installed. **Starting from version 0.1.2, we decided to simplify the code and removing Node.js: only Bower is needed to install client-side dependencies.**
 
 ###Requirements
 
 - [git](http://git-scm.com/book/en/Getting-Started-Installing-Git)
-- [Node.js](http://nodejs.org/download/) 
 - [Bower](http://bower.io/#installing-bower)
 
-You can download the full repository here:
 
-- [https://github.com/densitydesign/raw/archive/master.zip](https://github.com/densitydesign/raw/archive/master.zip)
-	
-or from the command line:
+Clone Raw from the command line:
 
 	$ git clone git://github.com/densitydesign/raw.git
 
@@ -33,12 +31,18 @@ browse to Raw root folder:
 
 	$ cd raw
 
-install server-side dependencies:
+install client-side dependencies:
 
-	$ npm install
+	$ bower install
 	
-run server:
+You can now access Raw from any local web server. For example, you can run Python's built-in server:
 
-	$ npm start
+	python -m SimpleHTTPServer 4000
+
+or for Python 3+
+
+	python -m http.server 4000
 
 Once this is running, go to [http://localhost:4000/](http://localhost:4000/).
+
+Troubles with the installation? Maybe a look at the [issues](https://github.com/densitydesign/raw/issues) page can solve your problem, otherwise reach us on the [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw)
