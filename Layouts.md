@@ -1,4 +1,4 @@
-Currently, the following layouts are available:
+### Available
 
 - Treemap
 - Bubble Chart
@@ -8,7 +8,7 @@ Currently, the following layouts are available:
 - Hexagonal Binning
 - Alluvial Diagram (Fineo-like diagram)
 
-…and these will come soon:
+### Coming soon
 
 - [Parallel Set](http://www.jasondavies.com/parallel-sets/)
 - [Area Graph (Lee Byron's Streamgraph-like)](http://bl.ocks.org/mbostock/4060954)
@@ -17,7 +17,7 @@ Currently, the following layouts are available:
 - [Parallel Coordinates](http://mbostock.github.io/d3/talk/20111116/iris-parallel.html)
 - [Gantt Chart](http://bl.ocks.org/dk8996/5449641)
 
-…and these will come someday:
+### wish list
 
 - [Ribbon Streamgraph](http://www.flickr.com/photos/densitydesign/6937189744/in/set-72157629041140561)
 - [Scatterplot Voronoi Tesselation](http://mbostock.github.io/d3/talk/20111116/airports-all.html)
