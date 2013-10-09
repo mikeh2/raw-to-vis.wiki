@@ -3,13 +3,14 @@
 - Treemap
 - Bubble Chart
 - Circle Packing
-- Dendogram
-- Circular Dendogram
+- Dendrogram
+- Circular Dendrogram
 - Hexagonal Binning
 - Alluvial Diagram (Fineo-like diagram)
 
 ### Coming soon:
 
+- [Sunburst Partition](http://bl.ocks.org/mbostock/4063423)
 - [Parallel Set](http://www.jasondavies.com/parallel-sets/)
 - [Area Graph (Lee Byron's Streamgraph-like)](http://bl.ocks.org/mbostock/4060954)
 - [Horizon Chart](http://bl.ocks.org/mbostock/1483226)
