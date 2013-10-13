@@ -1,5 +1,3 @@
-#APIs proposal (aka Reusable Charts)
-
 The idea is to use APIs instead of objects. In this way a chart and a model can be defined using the APIs.
 
 ##Models
