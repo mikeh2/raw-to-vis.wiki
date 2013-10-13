@@ -100,7 +100,7 @@ This function resembles the Reusable Chart, where selection, data and options ar
 
 
 	treemap.draw(function(selection, data, options){
-		// draw here with selction, data and options
+		// draw here in the selection, using data and options
 		// ...
 	})
 
