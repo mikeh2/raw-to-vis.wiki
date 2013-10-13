@@ -26,7 +26,9 @@ If you want to run your instance of Raw locally on your machine, be sure you hav
 
 Clone Raw from the command line:
 
-	$ git clone git://github.com/densitydesign/raw.git
+```sh
+$ git clone git://github.com/densitydesign/raw.git
+```
 
 browse to Raw root folder:
 
