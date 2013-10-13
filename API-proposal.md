@@ -54,8 +54,8 @@ Example (points model for scatterplot):
 		var points = [];
 	    data.forEach(function(d){
 	  		var point = {};
-	  		point.x = options.x().length ? parseFloat(d[options.x()[0]]) : 0;
-	  		point.y = options.y().length ? parseFloat(d[options.y()[0]]) : 0;  
+	  		point.x = options.x() ? +d[options.x()] : 0;
+	  		point.y = options.y() ? +d[options.y()] : 0;  
 	    	points.push(point);
 	  	})
 	 	return points;
