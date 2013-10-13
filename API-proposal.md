@@ -28,7 +28,7 @@ model.**transform**(*value*)
 		// e.g. options.dimensions()
 	})
 
-model.**save(***[name]*)
+model.**save**(*[name]*)
 
 Make the model available globally (for other charts)
 
