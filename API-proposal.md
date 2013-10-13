@@ -1,7 +1,6 @@
-The idea is to use APIs instead of objects. In this way a chart and a model can be defined using the APIs.
+The idea is to use APIs instead of objects to define models and charts.
 
 ##Models
-
 
 raw.**model**
 
