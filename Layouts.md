@@ -25,5 +25,6 @@
 - Heatmap
 - [Bertin reorderable matrix](http://bost.ocks.org/mike/miserables/)
 - [Hierarchical edge bundling](http://mbostock.github.io/d3/talk/20111116/bundle.html)
+- Plot addresses on a map
 
 If you have any suggestion or request about new layouts to include, please let us know! If you have already created new layouts and you would like to see them included into Raw, please send us a [pull request](https://github.com/densitydesign/raw/pulls).
