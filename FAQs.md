@@ -6,15 +6,7 @@ RAW works with tabular data. You can upload [delimiter-separated values](http://
 
 ###What about json, xml or other formats?
 
-You can use well-formed JSON format only if it represents an array of objects, like this:
-
-	[
-		{ key : value, anotherKey : anotherValue },
-		{ key : value, anotherKey : anotherValue },
-		...
-	]
-
-If your JSON is not an array of objects or you have other data formats, like XML, we suggest to use [Open Refine](http://openrefine.org/) to export them in the right way.
+We do not currently support JSON or XML format. Sorry about that.
 
 ###Why can't I find pie charts, histograms or line charts on Raw?
 
