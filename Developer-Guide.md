@@ -1,3 +1,3 @@
 -
 
-[[Adding-New-Charts|Adding New Charts]]
+[[Adding New Charts]]
