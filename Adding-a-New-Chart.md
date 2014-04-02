@@ -170,60 +170,65 @@ chart.draw(function(selection,data) {
 
 The first thing we do within our drawing function is to set the size of the svg using the chart options - `width` and `height` - we have defined above:
 
-	selection
-		.attr("width", width())
-		.attr("height", height())
+```javascript
+selection
+	.attr("width", width())
+	.attr("height", height())
+```
 
 As you can see, to get the value of each option we simply call it. The value will correspond to the one set by the user thorugh the GUI element connected to it. The type of value can vary according to the type of option. In this case, since the two options are numeric ones, the returned values will be numbers.
 
 Our scatter plot will need two linear scales, to properly scale the `x` and `y` values of the points to our svg size. To calculate the domain of the scales we will use the [d3.max](http://) function on the array of points, specifying which key to use (let's assuming all the values will be positive and thus having 0 as the minimum value).
 Since we want to allow the user define a margin for our visualization, we will include that into the scales:
 
+```javascript
+var xScale = d3.scale.linear()
+	.domain([0, d3.max(data, function (d){ return d.x; })])
+	.range([margin(), width()-margin()]);
+	
+var yScale = d3.scale.linear()
+	.domain([0, d3.max(data, function (d){ return d.y; })])
+	.range([height()-margin(), margin()]);
+```
+
+Now we can draw the points, by using simple svg circle elements:
+
+```javascript
+selection.selectAll("circle")
+	.data(data)
+	.enter().append("circle")
+	.attr("cx", function(d) { return xScale(d.x); })
+	.attr("cy", function(d) { return yScale(d.y); })
+	.attr("r", 5)
+```
+
+Summing up, our draw function will look like this:
+
+```javascript
+chart.draw(function (selection, data){
+
+	// svg size
+	selection
+		.attr("width", width())
+		.attr("height", height())
+
+	// x and y scale
 	var xScale = d3.scale.linear()
 		.domain([0, d3.max(data, function (d){ return d.x; })])
 		.range([margin(), width()-margin()]);
-	
+			
 	var yScale = d3.scale.linear()
 		.domain([0, d3.max(data, function (d){ return d.y; })])
 		.range([height()-margin(), margin()]);
 
-Now we can draw the points, by using simple svg circle elements:
-
+	// let's plot the dots
 	selection.selectAll("circle")
 		.data(data)
 		.enter().append("circle")
 		.attr("cx", function(d) { return xScale(d.x); })
 		.attr("cy", function(d) { return yScale(d.y); })
 		.attr("r", 5)
-
-Summing up, our draw function will look like this:
-
-	chart.draw(function (selection, data){
-
-		// svg size
-		selection
-			.attr("width", width())
-			.attr("height", height())
-
-		// x and y scale
-		var xScale = d3.scale.linear()
-			.domain([0, d3.max(data, function (d){ return d.x; })])
-			.range([margin(), width()-margin()]);
-			
-		var yScale = d3.scale.linear()
-			.domain([0, d3.max(data, function (d){ return d.y; })])
-			.range([height()-margin(), margin()]);
-
-		// let's plot the dots
-		selection.selectAll("circle")
-			.data(data)
-			.enter().append("circle")
-			.attr("cx", function(d) { return xScale(d.x); })
-			.attr("cy", function(d) { return yScale(d.y); })
-			.attr("r", 5)
-
-	})
-
-
+})
+```
 
 You can find the code for this chart [here](http://).
