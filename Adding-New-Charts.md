@@ -179,7 +179,7 @@ selection
 As you can see, to get the value of each option we simply call it. The value will correspond to the one set by the user thorugh the GUI element connected to it. The type of value can vary according to the type of option. In this case, since the two options are numeric ones, the returned values will be numbers.
 
 Our scatter plot will need two linear scales, to properly scale the `x` and `y` values of the points to our svg size. To calculate the domain of the scales we will use the [d3.max](http://) function on the array of points, specifying which key to use (let's assuming all the values will be positive and thus having 0 as the minimum value).
-Since we want to allow the user define a margin for our visualization, we will include that into the scales:
+Since we want to allow the user define a `margin` for our visualization, we will include that into the scales:
 
 ```javascript
 var xScale = d3.scale.linear()
