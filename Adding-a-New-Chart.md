@@ -1,8 +1,3 @@
-#Adding a New Chart
-
-Create a simple scatterplot.
-
-
 ##Getting started
 
 Let's create a new script file for our chart (e.g. `chart.js`) within the `charts/` folder and include it in the `index.html`:
