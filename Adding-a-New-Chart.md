@@ -139,27 +139,32 @@ var width = chart.number()
 
 Similarly, we create an option for both the height
 
-	var height = chart.number()
-		.title('Height')
-		.defaultValue(900)
+```javascript
+var height = chart.number()
+    .title('Height')
+    .defaultValue(900)
+```
 
 and the margin
 
-	var margin = chart.number()
-		.title('Margin')
-		.defaultValue(900)
-	
+```javascript
+var margin = chart.number()
+    .title('Margin')
+    .defaultValue(900)
+```	
 
 ###Drawing Function
 
 Finally, we need to define the chart, using the `draw` function. This function is called passing two arguments: the *selection* and the *data*. The *selection* represents the svg element (as a common [D3 selection](https://github.com/mbostock/d3/wiki/Selections#selecting-elements)) where the visualization will appear in RAW, while the *data* is the data structure resulting from running the model on the original records:
 
 
-	chart.draw(function(selection,data) {
-		// selection is the svg element
-		// data is the data structure resulting from the application of the model
-		// generate chart here...
-	})
+```javascript
+chart.draw(function(selection,data) {
+	// selection is the svg element
+	// data is the data structure resulting from the application of the model
+	// generate chart here...
+})
+```
 
 **Important!** This function will be called any time the users change an option value. **The svg will be cleared everytime before calling this function.** In this way, D3's [enter-update-exit pattern](http://) does not make much sense within RAW's charts, since the *selection* is always empty when passed to the draw function. Since RAW is meant to be a tool for the production of non-interactive visualizations, to be furtherly elaborated using vector-graphics tools, this should not be perceived as a limitation, but, at the contrary, as a way to simplify charts' drawing code.
 
