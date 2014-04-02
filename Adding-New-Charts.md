@@ -142,7 +142,7 @@ Similarly, we create an option for both the height
 ```javascript
 var height = chart.number()
     .title('Height')
-    .defaultValue(900)
+    .defaultValue(600)
 ```
 
 and the margin
@@ -150,7 +150,7 @@ and the margin
 ```javascript
 var margin = chart.number()
     .title('Margin')
-    .defaultValue(900)
+    .defaultValue(10)
 ```	
 
 ###Drawing Function
