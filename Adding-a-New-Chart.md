@@ -8,51 +8,64 @@ Let's create a new script file for our chart (e.g. `chart.js`) within the `chart
 
 While it is not strictly necessary, **it is always better to wrap the whole chart code within a self-executing function**, in order to isolate the scope and do not worry about other scripts' variable names.
 
-	(function(){
-		// your chart code here...
-	})();
+```javascript
+(function(){
+	// your chart code here...
+})();
+```
 
 ##Creating the Model
 
 The first step to add a new chart in RAW is defining which model the chart should use for the data. This is due to the fact that RAW works with tabular data, while many D3 layouts requires specific data structures (e.g. [hierarchies for Bubble Charts](http://bl.ocks.org/mbostock/4063269#flare.json) or [nodes-links for Force-directed Graphs](http://bl.ocks.org/mbostock/4062045#miserables.json)). It becomes neccessary then to transform the data records into the appropriate structure our chart works with. In this way users will be able to specify which columns they want to use - and how they want to use them - to construct the appropriate data structure.
 
 Let's use a concrete example. We want to create a simple scatter plot chart to display two numeric dimensions in the dataset using [Cartesian coordinates](http://en.wikipedia.org/wiki/Cartesian_coordinate_system). Since each point in the scatter plot is defined by two coordinates, our chart will expect an array of objects containing an `x` and an `y` value, for each record in our dataset. Something like this:
-	
-	[
-		{ x: 0.1234, y: 56789 },
-		{ x: 1.4321, y: 76895 },
-		...
-	]
 
+```javascript
+[
+	{ x: 0.1234, y: 56789 },
+	{ x: 1.4321, y: 76895 },
+	...
+]
+```
 
 ###Dimensions, or Letting Users Control Data Transformation
 
 We need to define a new model that allows the creation of the points array, starting from the data set. First of all, we need to construct the model:
 
-	var model = raw.model();
+```javascript
+var model = raw.model();
+```
 
 Then, we need to define the dimensions we want to expose to the user for the creation of the structure. For each dimension we define, RAW will create a GUI component to let the user associate one or more columns to that dimension. 
 
 As we have seen, for our scatter plot points, we need to define an `x` and `y` numeric dimension. Let's start with the `x` and create the dimension:
 
+```javascript
 	var x = model.dimension();
+```
 
 Adding a *title* is necessary to let the users know what the dimension is for:
 
-	x.title('X Axis');
+```javascript
+x.title('X Axis');
+```
 	
 Since the scatterplot works with numeric dimensions, we need to tell the users to associate this dimension only to numeric columns in their data. We do that by specifying its *types*: 
 
-	x.types(Number);
+```javascript
+x.types(Number);
+```
 
 Please, note that types are indicated using the native JavaScript class. Currently, the following data types are available: `Number`, `String`, `Date`. 
 See the [API Reference](http://) for more information.
 
 However, since models allow function chaining, we could write the previous chunks of code in this way too:
 
-	var x = model.dimension()
-		.title("X Axis")
-		.types(Number);
+```javascript
+var x = model.dimension()
+   .title("X Axis")
+   .types(Number);
+```
 
 Defining the `y` dimension is pretty similar:
 
