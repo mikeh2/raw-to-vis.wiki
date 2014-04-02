@@ -115,7 +115,7 @@ First of all we need to construct the options:
 var width = chart.number();
 ```
 
-Since the chart width is a numeric value, we need to control it through a *number option*. Currently, RAW allows the creation of the following option types: numbers, checkbox, lists, colors and text. Each of these options provides its own methods, so please refer to API reference for more details about them.
+Since the chart width is a numeric value, we need to control it through a *number option*. Currently, RAW allows the creation of the following option types: numbers, checkbox, lists and colors. Each of these options provides its own methods, please refer to API Reference for more details about them.
 
 We provide a title to indicate what this option is about:
 	
