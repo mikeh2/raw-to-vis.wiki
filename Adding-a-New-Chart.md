@@ -41,7 +41,7 @@ Then, we need to define the dimensions we want to expose to the user for the cre
 As we have seen, for our scatter plot points, we need to define an `x` and `y` numeric dimension. Let's start with the `x` and create the dimension:
 
 ```javascript
-	var x = model.dimension();
+var x = model.dimension();
 ```
 
 Adding a *title* is necessary to let the users know what the dimension is for:
@@ -69,23 +69,26 @@ var x = model.dimension()
 
 Defining the `y` dimension is pretty similar:
 
-	var y = model.dimension()
-		.title("Y Axis")
-		.types(Number);
-
+```javascript
+var y = model.dimension()
+    .title("Y Axis")
+    .types(Number);
+```
 
 ###Map Function
 
 Now that we have defined the dimensions of our model, we need to define the actual function to transform the data into the objects we want. We define this transformation within model's `map` function:
 
-	model.map(function(data) {
-		return data.map(function(d) {
-			return {
-				x : +x(d),
-				y : +y(d)
-			}
-		})
+```javascript
+model.map(function(data) {
+	return data.map(function(d) {
+		return {
+			x : +x(d),
+			y : +y(d)
+		}
 	})
+})
+```
 
 The function we define for `model.map` will receive the whole data set and its returning value will be passed directly to the chart. As you can see, in our case this function is pretty simple: for each object in the data, it creates a new object with the two properties `x` and `y` we need for our scatterplot. The values of those properties will depend on the columns the user associated to those dimensions (throught the GUI).
  
@@ -94,12 +97,11 @@ Dimensions work as accessors, when we pass them an object they return the value 
 
 ##The Chart
 
-
-	var chart = raw.chart()
-		.title("Simple Scatter Plot")
-		.model(model)
-
-
+```javascript
+var chart = raw.chart()
+    .title("Simple Scatter Plot")
+    .model(model)
+```
 
 ###Options, or Letting Users Customize the Visualization
 
@@ -109,23 +111,31 @@ In our case, we want the user to control the size of the chart (i.e. width and h
 
 First of all we need to construct the options:
 
-	var width = chart.number();
+```javascript
+var width = chart.number();
+```
 
 Since the chart width is a numeric value, we need to control it through a *number option*. Currently, RAW allows the creation of the following option types: numbers, checkbox, lists, colors and text. Each of these options provides its own methods, so please refer to API reference for more details about them.
 
 We provide a title to indicate what this option is about:
 	
-	width.title('Width')
+```javascript
+width.title('Width')
+```
 
 And an initial value:
 
-	width.defaultValue(900)
+```javascript
+width.defaultValue(900)
+```
 
 As before, we can write the same code in this way:
 	
-	var width = chart.number()
-		.title('Width')
-		.defaultValue(900)
+```javascript
+var width = chart.number()
+    .title('Width')
+    .defaultValue(900)
+```
 
 Similarly, we create an option for both the height
 
