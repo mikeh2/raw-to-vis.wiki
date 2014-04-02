@@ -10,7 +10,7 @@ While it is not strictly necessary, **it is always better to wrap the whole char
 
 ```javascript
 (function(){
-	// your chart code here...
+	// your code here...
 })();
 ```
 
