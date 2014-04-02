@@ -2,8 +2,9 @@
 
 Let's create a new script file for our chart (e.g. `chart.js`) within the `charts/` folder and include it in the `index.html`:
 
-	
-	<script src="charts/chart.js"></script>
+```javascript
+<script src="charts/chart.js"></script>
+```
 
 While it is not strictly necessary, **it is always better to wrap the whole chart code within a self-executing function**, in order to isolate the scope and do not worry about other scripts' variable names.
 
