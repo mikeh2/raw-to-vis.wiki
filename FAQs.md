@@ -38,7 +38,7 @@ Yes, Raw is intended to be open and extensible so you can add your custom layout
 
 ###Hey, I found a bug, how can I report it?
 
-Great! You found one! We’d love to know more about it. Open a new [issue](https://github.com/densitydesign/raw/issues) here on GitHub or create a new topic on our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw) or and we will solve it as soon as possible. Thanks!
+Great! You found one! We’d love to know more about it. Open a new [issue](https://github.com/densitydesign/raw/issues) here on GitHub or create a new topic on our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw) and we will look into it as soon as possible. Thanks!
 
 
 ###Can I publish the visualizations I do with Raw?
