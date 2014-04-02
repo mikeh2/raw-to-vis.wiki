@@ -2,7 +2,7 @@
 
 Let's create a new script file for our chart (e.g. `chart.js`) within the `charts/` folder and include it in the `index.html`:
 
-```javascript
+```html
 <script src="charts/chart.js"></script>
 ```
 
