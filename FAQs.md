@@ -2,7 +2,7 @@ If you have questions and you can’t find an answer here, please go to our [Goo
 
 ###What format should I use for my data?
 
-Raw needs simple data formats. You can upload [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) in plain-text form. You just have to copy and paste them from spreadsheets or  text files and you’ll be ready to visualize them. Otherwise, you can directly drop the files in! See the sample data as an example of formats.
+RAW works with tabular data. You can upload [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) in plain-text form. You just have to copy and paste them from spreadsheets or  text files and you’ll be ready to visualize them. Otherwise, you can directly drop the files in! See the sample data as an example of formats.
 
 ###What about json, xml or other formats?
 
