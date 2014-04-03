@@ -5,7 +5,7 @@ Primarily conceived as a tool for designers and vis geeks, **Raw** aims at provi
 
 Knowing the need of working with sensitive information, the data uploaded to **Raw** is processed only by the web browser: no server-side operation or storage are performed - no one will see, touch or copy your data!
 
-**Raw** is also highly customizable and extensible, accepting new custom layouts defined by users. For more information about how to add or edit layouts, see the Documentation section.
+**Raw** is also highly customizable and extensible, accepting new custom charts defined by users. For more information about how to add or edit charts, see the [[Developer Guide]]. For a complete documentation see [[API Reference]].
 
 ##Resources
 
