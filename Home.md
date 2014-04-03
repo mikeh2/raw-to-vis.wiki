@@ -13,10 +13,11 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 * [[Tutorials]]
 * [[Layouts]]
 * [[Developer Guide]]
+* [[API Reference]] 
 
 
 ##Installation
-If you want to run your instance of Raw locally on your machine, be sure you have the following requirements installed. **Starting from version 0.1.2, we decided to simplify the code and removing Node.js: only Bower is needed to install client-side dependencies.**
+If you want to run your instance of Raw locally on your machine, be sure you have the following requirements installed.
 
 ###Requirements
 
