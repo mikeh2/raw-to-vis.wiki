@@ -57,4 +57,4 @@ $ python -m http.server 4000
 
 Once this is running, go to [http://localhost:4000/](http://localhost:4000/).
 
-Troubles with the installation? Maybe a look at the [issues](https://github.com/densitydesign/raw/issues) page can solve your problem, otherwise reach us on the [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw)
+**Troubles with the installation?** Maybe a look at the [issues](https://github.com/densitydesign/raw/issues) page can solve your problem, otherwise reach us on the [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw)
