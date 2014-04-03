@@ -28,7 +28,7 @@ Let's use a concrete example. We want to create a simple scatter plot chart to d
 ]
 ```
 
-###Dimensions, or Letting Users Control Data Transformation
+###Defining Model Dimensions
 
 We need to define a new model that allows the creation of the points array, starting from the data set. First of all, we need to construct the model:
 
@@ -103,7 +103,7 @@ var chart = raw.chart()
     .model(model)
 ```
 
-###Options, or Letting Users Customize the Visualization
+###Defining Chart Options, or Letting Users Customize the Visualization
 
 Similarly to the dimensions in the model, options define those variables that we want to expose to the users to allow them to customize the visualization. But instead of controlling data transformation, chart options control visual properties of the chart (e.g. width, height, radius, paddings, colors, ...). Any time we want to let the user control one of these aspect we can create an option. Similarly to dimensions, RAW will create an appropriate GUI element to let the user control that property.
 
