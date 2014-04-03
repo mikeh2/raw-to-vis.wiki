@@ -1,6 +1,5 @@
 Since most (D3) layouts operates on specific data structures (e.g. [hierarchies for Bubble Charts](http://bl.ocks.org/mbostock/4063269#flare.json) or [nodes-links for Force-directed Graphs](http://bl.ocks.org/mbostock/4062045#miserables.json)), RAW provides an interface (both logical and graphical) to let users transforming the data into the appropriate structure required by the chart. This can be done through **models.** In short, a model transforms data records into the 'something else' charts need to work with. Differently from the native JavaScript `map` function (which always creates a one-to-one map), models can return any sort of object (i.e. arrays, objects, numbers, strings...). RAW will create the necessary GUI elements to let the users decide which dimensions using within the transformation process.
 
-
 raw.**model**()
 
 Constructs a new model. A model works through a [map function](http://) and one or more [map dimensions.](http://) The map function takes the original data (records) in input and transform them into the structure required by the chart. Model dimensions define those transformation variables needed to be exposed to - and controlled by - the user.
@@ -15,10 +14,11 @@ If *function* is specified, sets the map function to the specified function. If 
 
 The default map function is the identity function and thus returns the input data.
 
-	function map(data) {
-		return data;
-	}
-
+```javascript
+function map(data) {
+	return data;
+}
+```
 
 model.**dimensions**()
 
@@ -67,9 +67,9 @@ Reset the value of the dimension, by clearing its value.
 
 Since most of the layouts share the same structure, RAW comes with some built-in models, ready to be used for new charts. In 
 
-	var points = raw.models.points();
+var points = raw.models.points();
 	
-	model.dimensions().remove('dimension')
+model.dimensions().remove('dimension')
 
 ###Points
 
