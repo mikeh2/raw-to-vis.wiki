@@ -116,7 +116,7 @@ We can specify both a title and a description, in order to give the user informa
 ```javascript
 chart.title("Simple scatter plot")
     .description("A simple scatter plot for learning purposes")
-
+```
 The next step is to define some options we want the users to control through the user interface.
 
 ###Defining Chart Options, or Letting Users Customize the Visualization
