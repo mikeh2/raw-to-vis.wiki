@@ -22,13 +22,15 @@ chart.**draw**([*function*])
 If *function* is specified, sets the drawing function to the specified function. If *function* is not specified, returns the current drawing function. The drawing function is passed two arguments: the *selection* and the *data*. The *selection* represents the SVG element where drawing the visualization, while *data* is the data structure resulting from running the model on the original records:
 
 
-	function(selection,data) {
-		// generate chart here...
-	}
+```javascript
+function(selection,data) {
+	// generate chart here...
+}
+```
 
 This function must contain the code necessary to generate the chart on the *selection* and using the *data*. Chart options (see below) must be used in this function to access the current values users selected for the corresponding values.
 
-The draw function function will be called any time the users change an option value. **The svg will be cleared everytime before calling this function.** In this way, D3's [enter-update-exit pattern](http://) does not make much sense within RAW's charts, since the *selection* is always empty when passed to the draw function. Since RAW is meant to be a tool for the production of non-interactive visualizations, to be furtherly elaborated using vector-graphics tools, this should not be perceived as a limitation, but, at the contrary, as a way to simplify charts' drawing code.
+The draw function will be called any time the users change an option value. **The svg will be cleared everytime before calling this function.** In this way, D3's [enter-update-exit pattern](http://) does not make much sense within RAW's charts, since the *selection* is always empty when passed to the draw function. Since RAW is meant to be a tool for the production of non-interactive visualizations, to be furtherly elaborated using vector-graphics tools, this should not be perceived as a limitation, but, at the contrary, as a way to simplify charts' drawing code.
 
 In order to include all the styles within the SVG code and allow the users to export exactly what they are looking at in RAW, **CSS styles cannot be used.** Every style or attribute declaration has to be explicitly defined in the draw function (i.e. through [.style](https://github.com/mbostock/d3/wiki/Selections#style) or [.attr](https://github.com/mbostock/d3/wiki/Selections#attr) D3's operators).
 
@@ -62,7 +64,7 @@ Resets the option to its *defaultValue*.
 
 ###Number
 
-Numbers are used to bind numeric values to simple INPUT elements.  
+Numbers bind numeric values to numeric INPUT elements.  
 
 chart.**number**()
 
@@ -78,7 +80,7 @@ If *boolean* is specified, enables or disables the possibility to set the value 
 
 ###Checkbox
 
-Checkboxes are used to bind boolean values to CHECKBOX elements.
+Checkboxes bind boolean values to CHECKBOX elements.
 
 chart.**checkbox**()
 
@@ -90,9 +92,11 @@ Returns the boolean value bound to this option.
 
 ###List
 
-Lists are used to bind values to SELECT elements. The user could choose one of the values through a dropdown menu.
+Lists bind values to SELECT elements. The user could choose one of the values through a dropdown menu.
 
 chart.**list**()
+
+Constructs a list option.
 
 **list**()
 
@@ -105,10 +109,15 @@ If *array* is specified, sets the array of possible values to the specified arra
 
 ###Color
 
+Colors bind color scales to color picker elements. Users can choose both the type of scale they want to use (e.g. ordinal, linear, ...) and the colors for the single values of the scale.
+
 chart.**color**()
 
-color.**domain**()
+Constructs a new color option.
 
-color.**on**(*type*[, *listener*])
+color.**domain**([*colors*[, *accessor*]])
 
-"change"
+If *colors* is specified, sets the domain of the color scale to *colors*. If colors is not specified, returns the current domain of the color scale. An optional *accessor* function may be specified, which is equivalent to calling *colors.map(accessor)* before setting the color domain. 
+
+**This method must be called before using the color scale in the draw function.
+**
