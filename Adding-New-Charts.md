@@ -1,3 +1,7 @@
+Differently from other great projects out there, RAW does not come with a strict framework to write charts. In RAW, charts can be written as you prefer, like in [bl.ocks](http://bl.ocks.org/). However, since the goal of RAW is to let other users using their data with your charts, allowing them to control their aspects, RAW requires to .
+
+Basically, there are two main objects in RAW: [[Models]] and [[Charts]]. Models create the data structure needed by Charts, while Charts contain the code to draw the visualization.
+
 ##Getting started
 
 First of all, let's create a new script file for our chart (e.g. `chart.js`) within the `charts/` folder and include it in the `index.html`:
