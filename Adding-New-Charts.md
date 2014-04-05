@@ -101,11 +101,23 @@ Dimensions work as accessors, when we pass them an object they return the value 
 
 ##The Chart
 
+Once we have defined the Model, we can move on the Chart. The first step is to construct a new chart:
+
 ```javascript
-var chart = raw.chart()
-    .title("Simple Scatter Plot")
-    .model(model)
+var chart = raw.chart();
 ```
+
+Then, we need to specify the Model we want this chart to work with. In this way, charts do not have to worry about data transformation, but RAW will pass to them the proper structure resulting from the model:
+
+chart.model(model);
+
+We can specify both a title and a description, in order to give the user information about what the chart is and does:
+
+```javascript
+chart.title("Simple scatter plot")
+    .description("A simple scatter plot for learning purposes")
+
+The next step is to define some options we want the users to control through the user interface.
 
 ###Defining Chart Options, or Letting Users Customize the Visualization
 
