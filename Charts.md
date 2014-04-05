@@ -119,5 +119,4 @@ color.**domain**([*colors*[, *accessor*]])
 
 If *colors* is specified, sets the domain of the color scale to *colors*. If colors is not specified, returns the current domain of the color scale. An optional *accessor* function may be specified, which is equivalent to calling *colors.map(accessor)* before setting the color domain. 
 
-**This method must be called before using the color scale in the draw function.
-**
+**This method must be called before using the color scale in the draw function.**
