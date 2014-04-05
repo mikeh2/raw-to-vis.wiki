@@ -1,6 +1,6 @@
-Differently from other great projects out there, RAW does not come with a strict framework to write charts. In RAW, charts can be written as you prefer, like in [bl.ocks](http://bl.ocks.org/). However, since the goal of RAW is to let other users using their data with your charts, allowing them to control their aspects, RAW requires to .
+Differently from other great projects out there, RAW does not come with a strict framework to write charts. In RAW, charts can be written as you prefer, like in [bl.ocks](http://bl.ocks.org/). 
 
-Basically, there are two main objects in RAW: [[Models]] and [[Charts]]. Models create the data structure needed by Charts, while Charts contain the code to draw the visualization.
+Basically, there are two main objects in RAW: [[Models]] and [[Charts]]. Models create the data structure needed by charts, while Charts contain the code to draw the visualization. 
 
 ##Getting started
 
@@ -110,6 +110,8 @@ var chart = raw.chart()
 ###Defining Chart Options, or Letting Users Customize the Visualization
 
 Similarly to the dimensions in the model, options define those variables that we want to expose to the users to allow them to customize the visualization. But instead of controlling data transformation, chart options control visual properties of the chart (e.g. width, height, radius, paddings, colors, ...). Any time we want to let the user control one of these aspect we can create an option. Similarly to dimensions, RAW will create an appropriate GUI element to let the user control that property.
+
+> Create an option for each variable you want give users control on.
 
 In our case, we want the user to control the size of the chart (i.e. width and height) as well as its margins. Let's start with the width..
 
