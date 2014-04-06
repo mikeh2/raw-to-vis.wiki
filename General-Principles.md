@@ -1,4 +1,4 @@
-This page aims at collecting some basic principles behind the creation of new charts and models and, more in general behind the use of RAW.
+This page aims at collecting some basic principles behind the creation of new charts and models.
 
 
 ### Use only SVG Elements 
