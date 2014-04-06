@@ -8,7 +8,7 @@ RAW works with tabular data. There are many ways you can upload your data in RAW
 - Copying and pasting your data from a spreadsheet (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. 
 - Typing your data into the text area. While it unlikely to use this option, it could be useful for editing your data.
 
-See the sample data as an example for formats.
+See the [sample datasets](https://github.com/densitydesign/raw/tree/master/samples) as examples for formats.
 
 ###What about json, xml or other formats?
 
