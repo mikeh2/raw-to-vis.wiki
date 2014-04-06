@@ -4,6 +4,8 @@ RAW comes with APIs to create and edit charts. Please, refer to the [[API Refere
 
 ##Getting started
 
+If you have not done this yet, please clone the RAW repository on your machine and follow the [instructions](https://github.com/densitydesign/raw#installation) to install dependencies and run it. You can now work on your local version and test the new charts. If you want us to include your chart in the official release of RAW, please contact us or send us a pull request.
+
 First of all, let's create a new script file for our chart (e.g. `chart.js`) within the `charts/` folder and include it in the `index.html`:
 
 ```html
