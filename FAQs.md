@@ -1,4 +1,4 @@
-If you have questions and you can’t find an answer here, please go to our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw), check if someone has the same problem or open a new topic. If your problem is really that big, please contact us at <raw@densitydesign.org>.
+If you have questions and you can’t find an answer here, please go to our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw), check if someone has the same problem or open a new topic. If your problem is really that big or urgent, please contact us at <raw@densitydesign.org> and we will look into it as soon as possible.
 
 ###What format should I use for my data?
 
