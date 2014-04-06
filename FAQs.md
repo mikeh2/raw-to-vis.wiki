@@ -55,7 +55,7 @@ Yes, it’s really simple. You can export the visualization in vector format (SV
 
 ###Can I embed a visualization in my website?
 
-Sure, RAW works with <svg> elements, so just copy and paste the code you find at the bottom of the app into any HTML page to embed it.
+Sure, RAW works with svg elements, so just copy and paste the code you find at the bottom of the app into any HTML page to embed it.
 
 ###Can I add new charts?
 
