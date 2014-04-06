@@ -75,4 +75,4 @@ Not really… But it would be really nice of you to credit RAW and add a link to
 
 ###Who made RAW?
 
-RAW has been developed by [Giorgio Caviglia](https://github.com/giorgiocaviglia), Michele Mauri, Matteo Azzi and Giorgio Uboldi at the [DensityDesign Research Lab](http://www.densitydesign.org) at the Politecnico di Milano.
+RAW has been designed and developed by [Giorgio Caviglia](https://github.com/giorgiocaviglia), Michele Mauri, Matteo Azzi and Giorgio Uboldi at the [DensityDesign Research Lab](http://www.densitydesign.org) at the Politecnico di Milano.
