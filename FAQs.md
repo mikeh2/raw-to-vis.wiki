@@ -5,7 +5,7 @@ If you have questions and you can’t find an answer here, please go to our [Goo
 RAW works with tabular data. There are many ways you can upload your data in RAW:
 
 - Dropping a plain text file containing [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) such as .csv or .tsv. File extension does not matter!
-- Copying and pasting your data from a spreadsheets (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. 
+- Copying and pasting your data from a spreadsheet (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. 
 - Typing your data into the text area. While it unlikely to use this option, it could be useful for editing your data.
 
 See the sample data as an example for formats.
