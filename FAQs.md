@@ -65,7 +65,7 @@ Definitely! RAW is intended to be open and extensible so you can add your custom
 
 Great! You found one! We’d love to know more about it. Open a new [issue](https://github.com/densitydesign/raw/issues) here on GitHub or create a new topic on our [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw) and we will look into it as soon as possible. Thanks!
 
-###Can I publish the visualizations I do with Raw?
+###Can I publish the visualizations I do with RAW?
 
 Of course! You are completely free to share, publish and modify the visualizations produced with RAW. We would appreciate if you share with us your amazing work done using RAW.
 
