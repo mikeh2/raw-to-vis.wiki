@@ -47,7 +47,7 @@ Well, it depends mostly on your browser and your machine configuration, however,
 
 ###Does RAW store my data?
 
-Nope. RAW is a web app but your data are not sent or stored anywhere. Feel safe to use confidential data because they will stay on your computer, even when using the version online. However, if it makes you more comfortable, you can always download and run RAW locally. See [here](https://github.com/densitydesign/raw#installation) how.
+Nope. RAW is a web app but your data are not sent or stored anywhere. Feel safe to use confidential data because they will stay on your computer, even when using our online version. However, if it makes you more comfortable, you can always download and run RAW locally. See [here](https://github.com/densitydesign/raw#installation) how.
 
 ###Can I edit the visualizations?
 
