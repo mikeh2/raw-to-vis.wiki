@@ -16,7 +16,7 @@ Well, we focus on those layouts you can not (easily) create with other tools. Ho
 
 There can be different reasons why your data are not valid. If you simply copy and paste them from your spreadsheet software you should have clean data. Most of the time, the problem is related to missing delimiters in some lines. If the error is related to a specific line, please check that line and see if everything is ok. Sometimes, you want to use the delimiter char as a literal instead to separate columns. If this is the case, you can do that by double quoting the entire cell. Let's see an example:
 
-```javascript
+```
 First name, Age
 John Doe, 26
 Mark Smith, Jr.,34
@@ -25,7 +25,7 @@ Steve White, 53
 
 In the example before the value `Mark Smith, Jr.` will cause an error, since it includes the delimiter char (the comma) as a literal. If you want to use the comma in that way, you should double quote the value:
 
-```javascript
+```
 First name,Age
 John Doe,26
 "Mark Smith, Jr.",34
