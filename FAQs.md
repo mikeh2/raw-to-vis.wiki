@@ -72,3 +72,7 @@ Of course! You are completely free to share, publish and modify the visualizatio
 ###Should I credit RAW or you, guys?
 
 Not really… But it would be really nice of you to credit RAW and add a link to the [official website](http://raw.densitydesign.org). Anyway, we remind you that RAW is released under the [LGPL License (v3)](https://github.com/densitydesign/raw/blob/master/LICENSE). While this is less relevant if you use RAW as it is, it becomes more important to respect all the [terms and conditions](https://github.com/densitydesign/raw/blob/master/COPYING.LESSER) of the License when you modify RAW's code. Please, do not hesitate to [contact us](mailto:raw@densitydesign.org) if you have any doubts about this matter.
+
+###Who made RAW?
+
+RAW has been developed by [Giorgio Caviglia](https://github.com/giorgiocaviglia), Michele Mauri, Matteo Azzi and Giorgio Uboldi at the [DensityDesign Research Lab](http://www.densitydesign.org) at the Politecnico di Milano.
