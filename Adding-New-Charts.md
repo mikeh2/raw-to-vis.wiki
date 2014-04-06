@@ -103,7 +103,7 @@ Dimensions work as accessors, when we pass them an object they return the value 
 
 ##The Chart
 
-Once we have defined the Model, we can move on the Chart. The first step is to construct a new chart:
+Once we have defined the Model, we can move on to the Chart. The first step is to construct a new chart:
 
 ```javascript
 var chart = raw.chart();
