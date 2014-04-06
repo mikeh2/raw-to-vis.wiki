@@ -12,9 +12,9 @@ We do not currently support JSON or XML format. Sorry about that.
 
 Well, we focus on those layouts you can not (easily) create with other tools. However, if you REALLY want pie charts, you can visit this [link](http://lmgtfy.com/?q=how+to+do+pie+charts+in+illustrator).
 
-###Raw says there is something wrong with my data…
+###Raw says there is something wrong with my data
 
-There can be different reasons why your data are not valid. If you simply copy and paste them from your spreadsheet software you should have clean data. Most of the time, the problem is related to missing delimiters in some lines. If the error is related to a specific line, please check that line and see if everything is ok.
+There can be many reasons why RAW cannot parse your data. However, most of the time, the problem is related to a mismatch between the delimiters in your header (first row) and the other lines. In general, copying and pasting data from your spreadsheet software is the best way to have clean data. If the error is related to a specific line, please check that line and see if everything is ok.
 
 Sometimes, you want to use the delimiter char as a literal instead to separate columns. If this is the case, you can do that by double quoting the entire cell. Let's see an example:
 
