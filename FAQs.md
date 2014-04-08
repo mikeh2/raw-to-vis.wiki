@@ -31,7 +31,7 @@ Mark Smith, Jr., 34
 Steve White, 53
 ```
 
-In the example before the value `Mark Smith, Jr.` will cause an error, since it includes the delimiter char (the comma) as a literal. If you want to use the comma in that way, you should double quote the value (RAW will remove the quotes from the value and you will not see them in your visualization):
+In the example above the value `Mark Smith, Jr.` will cause an error, since it includes the delimiter char (the comma) as a literal. If you want to use the comma in that way, you should double quote the value (RAW will remove the quotes from the value and you will not see them in your visualization):
 
 ```
 First name, Age
