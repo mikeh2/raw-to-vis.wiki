@@ -11,7 +11,6 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 
 * [[FAQs]]
 * [[Tutorials]]
-* [[Layouts]]
 * [[Developer Guide]]
 * [[API Reference]] 
 
