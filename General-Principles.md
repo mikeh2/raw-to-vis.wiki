@@ -3,7 +3,7 @@ This page aims at collecting some basic principles behind the creation of new ch
 ##Charts
 
 ### Use only SVG Elements 
-Since the main goal of RAW is to create visualization easily editable using vector graphic tools (e.g. Adobe Illustrator, Inkscape,...), charts must use only SVG elements.
+Since the main goal of RAW is to create visualization easily editable using vector graphic tools (e.g. Adobe Illustrator, Inkscape,...), charts must use only [SVG elements](https://github.com/mbostock/d3/wiki/SVG-Shapes#svg-elements).
 
 ### Define Styles in the Chart (No External CSS)
 Moreover, in order to include all the styles within the SVG code and allow the users to export exactly what they are looking at in RAW, external CSS styles cannot be used. Every style or attribute declaration has to be explicitly defined in the draw function (i.e. through [.style](https://github.com/mbostock/d3/wiki/Selections#style) or [.attr](https://github.com/mbostock/d3/wiki/Selections#attr) D3's operators).
