@@ -63,7 +63,7 @@ x.types(Number);
 ```
 
 Please, note that types are indicated using the native JavaScript class. Currently, the following data types are available: `Number`, `String`, `Date`. 
-See the [API Reference](http://) for more information.
+See the [[API Reference]] for more information.
 
 However, since models allow function chaining, we could write the previous chunks of code in this way too:
 
@@ -133,7 +133,7 @@ First of all we need to construct the options:
 var width = chart.number();
 ```
 
-Since the chart width is a numeric value, we need to control it through a *number option*. Currently, RAW allows the creation of the following option types: numbers, checkbox, lists and colors. Each of these options provides its own methods, please refer to API Reference for more details about them.
+Since the chart width is a numeric value, we need to control it through a *number option*. Currently, RAW allows the creation of the following option types: numbers, checkbox, lists and colors. Each of these options provides its own methods, please refer to the [[API Reference]] for more details about them.
 
 We provide a title to indicate what this option is about:
 	
@@ -198,7 +198,7 @@ selection
 
 As you can see, to get the value of each option we simply call it. The value will correspond to the one set by the user thorugh the GUI element connected to it. The type of value can vary according to the type of option. In this case, since the two options are numeric ones, the returned values will be numbers.
 
-Our scatter plot will need two linear scales, to properly scale the `x` and `y` values of the points to our svg size. To calculate the domain of the scales we will use the [d3.max](http://) function on the array of points, specifying which key to use (let's assuming all the values will be positive and thus having 0 as the minimum value).
+Our scatter plot will need two linear scales, to properly scale the `x` and `y` values of the points to our svg size. To calculate the domain of the scales we will use the [d3.max](https://github.com/mbostock/d3/wiki/Arrays#d3_max) function on the array of points, specifying which key to use (let's assuming all the values will be positive and thus having 0 as the minimum value).
 Since we want to allow the user define a `margin` for our visualization, we will include that into the scales:
 
 ```javascript
