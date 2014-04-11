@@ -251,4 +251,4 @@ chart.draw(function (selection, data){
 })
 ```
 
-You can find the code for this chart [here](http://).
+You can find the code for this chart [here](https://github.com/densitydesign/raw/blob/master/charts/chart.js).
