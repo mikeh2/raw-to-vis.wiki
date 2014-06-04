@@ -1,4 +1,4 @@
-Currently RAW supports (recognizes) the following date formats:
+Starting from v1.0.1 RAW supports (recognizes) the following date formats:
 
  Format | Examples 
 :-------|:--------
