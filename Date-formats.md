@@ -29,4 +29,5 @@ MMM/YYYY | Feb/2014
 MMMM/YYYY | Febraury/2014
 Q/YYYY | 1/2014
 
+See [http://momentjs.com/docs/#/parsing/string-format](http://momentjs.com/docs/#/parsing/string-format/) for a more detailed description of the available formats.
 If you have any suggestion about date formats you would like to see in RAW, just let us know!
