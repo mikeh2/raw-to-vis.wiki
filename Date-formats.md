@@ -2,7 +2,7 @@ Starting from v1.0.1 RAW supports (recognizes) the following date formats. See [
 
  Format | Examples 
 :-------|:--------
-MM DD YYYY | 15 06 2014
+MM DD YYYY | 02 16 2014
 DD MM YYYY | 16 02 2014
 YYYY MM DD | 2014 02 16
 MM-DD-YYYY | 02-16-2014
