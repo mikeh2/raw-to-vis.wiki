@@ -8,7 +8,7 @@ RAW works with tabular data (i.e. information which is possible to record or tra
 - **Copying and pasting your data from a spreadsheet** (e.g. Microsoft Excel, Google Docs, Apple Numbers...) or a text file. This is particularly helpful when you do not want to (or can not) export your data any time you change it or when you want to use only specific columns.
 - **Typing your data** directly into the text area. While it is unlikely to use this option, it can be useful for editing your data.
 
-See the [sample datasets](https://github.com/densitydesign/raw/tree/master/data) as examples for formats.
+See the [sample datasets](https://github.com/densitydesign/raw/tree/master/data) as examples of valid data formats.
 
 ###What about json, xml or other formats?
 
