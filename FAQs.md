@@ -4,9 +4,9 @@ If you have questions and you can’t find an answer here, please go to our [Goo
 
 RAW works with tabular data (i.e. information which is possible to record or track in a spreadsheet). There are many ways you can upload your data in RAW:
 
-- Dropping a plain text file containing [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) such as .csv or .tsv. File extension does not matter!
-- Copying and pasting your data from a spreadsheet (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. This is particularly helpful when you do not want (or can not) export your data any time you change it or when you need only specific columns.
-- Typing your data into the text area. While it is unlikely to use this option, it could be useful for editing your data.
+- **Dropping a plain text file** containing [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) such as .csv or .tsv. File extension does not matter!
+- **Copying and pasting your data from a spreadsheet** (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. This is particularly helpful when you do not want (or can not) export your data any time you change it or when you need only specific columns.
+- **Typing your data** into the text area. While it is unlikely to use this option, it could be useful for editing your data.
 
 See the [sample datasets](https://github.com/densitydesign/raw/tree/master/data) as examples for formats.
 
