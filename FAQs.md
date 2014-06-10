@@ -2,7 +2,7 @@ If you have questions and you can’t find an answer here, please go to our [Goo
 
 ###What format should I use for my data?
 
-RAW works with tabular data. There are many ways you can upload your data in RAW:
+RAW works with tabular data (i.e. information which is possible to record or track in a spreadsheet). There are many ways you can upload your data in RAW:
 
 - Dropping a plain text file containing [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) such as .csv or .tsv. File extension does not matter!
 - Copying and pasting your data from a spreadsheet (e.g. Microsoft Excel, Google Spreadsheet,...) or a text file. 
