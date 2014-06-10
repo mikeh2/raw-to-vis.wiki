@@ -6,7 +6,7 @@ RAW works with tabular data (i.e. information which is possible to record or tra
 
 - **Dropping a plain text file** containing [delimiter-separated values](http://en.wikipedia.org/wiki/Delimiter-separated_values) such as .csv or .tsv. File extension does not matter, as long as you use one of these delimters: comma, semicolon, tab or colon.
 - **Copying and pasting your data from a spreadsheet** (e.g. Microsoft Excel, Google Docs, Apple Numbers...) or a text file. This is particularly helpful when you do not want to (or can not) export your data any time you change it or when you want to use only specific columns.
-- **Typing your data** directly into the text area. While it is unlikely to use this option, it could be useful for editing your data.
+- **Typing your data** directly into the text area. While it is unlikely to use this option, it can be useful for editing your data.
 
 See the [sample datasets](https://github.com/densitydesign/raw/tree/master/data) as examples for formats.
 
