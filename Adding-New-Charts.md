@@ -100,6 +100,28 @@ The function we define for `model.map` will receive the whole data set and its r
  
 Dimensions work as accessors, when we pass them an object they return the value (of the column they are associated) for that object.
 
+Here the all code for the model: 
+
+```javascript
+var model = raw.model();
+
+var x = model.dimension() 
+	.title('X Axis')
+	.types(Number)
+
+var y = model.dimension() 
+	.title('Y Axis')
+	.types(Number)
+
+model.map(function (data){
+	return data.map(function (d){
+		return {
+			x : +x(d),
+			y : +y(d)
+		}
+	})
+})
+```
 
 ##The Chart
 
