@@ -145,7 +145,7 @@ The next step is to define some options we want the users to control through the
 
 ###Defining Chart Options, or Letting Users Customize the Visualization
 
-Similarly to the dimensions in the model, options define those variables that we want to expose to the users to allow them to customize the visualization. But instead of controlling data transformation, chart options control visual properties of the chart (e.g. width, height, radius, paddings, colors, ...). Any time we want to let the user control one of these aspect we can create an option. Similarly to dimensions, RAW will create an appropriate GUI element to let the user control that property.
+Similarly to the [dimensions in the model,](https://github.com/densitydesign/raw/wiki/Adding-New-Charts#defining-model-dimensions) options define those variables that we want to expose to the users to allow them to customize the visualization. But instead of controlling data transformation, chart options control visual properties of the chart (e.g. width, height, radius, paddings, colors, ...). Any time we want to let the user control one of these aspect we can create an option. Similarly to dimensions, RAW will create an appropriate GUI element to let the user control that property.
 
 In our case, we want the user to control the size of the chart (i.e. width and height) as well as its margins. Let's start with the width..
 
