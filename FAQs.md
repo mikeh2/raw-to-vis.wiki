@@ -40,14 +40,14 @@ John Doe, 26
 Steve White, 53
 ```
 
-If you have any trouble ask the [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw).
+If you have any trouble, please ask the [Google group](https://groups.google.com/forum/#!forum/densitydesign-raw).
 
 ###Is there a limit in terms of data size?
 Well, it depends mostly on your browser and your machine configuration, however, yes, if you are crashing the browser, it is too much data.
 
 ###Does RAW store my data?
 
-Nope. RAW is a web app but your data are not sent or stored anywhere. Feel safe to use confidential data because they will stay on your computer, even when using our online version. However, if it makes you more comfortable, you can always download and run RAW locally. See [here](https://github.com/densitydesign/raw#installation) how.
+Nope. RAW is a web app but your data are not sent or stored anywhere. Feel safe to use confidential data because they will stay on your computer, even when using our online version. However, if it makes you more comfortable, you can always download and run RAW locally. See [here](https://github.com/densitydesign/raw#installation) to know how.
 
 ###Can I edit the visualizations?
 
@@ -55,7 +55,7 @@ Yes, it’s really simple. You can export the visualization in vector format (SV
 
 ###Can I embed a visualization in my website?
 
-Sure, RAW works with svg elements, so just copy and paste the code you find at the bottom of the app into any HTML page to embed it.
+Sure, RAW works with svg format, so you can just copy and paste the code you find at the bottom of the app into any HTML page to embed it.
 
 ###Can I add new charts?
 
@@ -75,4 +75,4 @@ Not really… But it would be really nice of you to credit RAW and add a link to
 
 ###Who made RAW?
 
-RAW has been designed and developed by [Giorgio Caviglia](https://github.com/giorgiocaviglia), Michele Mauri, Matteo Azzi and Giorgio Uboldi at the [DensityDesign Research Lab](http://www.densitydesign.org) at the Politecnico di Milano.
+RAW has been designed and developed by [Giorgio Caviglia](http://www.giorgiocaviglia.com), Michele Mauri, Matteo Azzi and Giorgio Uboldi at the [DensityDesign Research Lab](http://www.densitydesign.org) at the Politecnico di Milano.
