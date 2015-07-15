@@ -56,7 +56,7 @@ Returns the option type as a string (i.e. `'number'` for number options).
 
 option.**defaultValue**([*value*])
 
-If *value* is specified, sets the initial value to the specified value. If *value* is not specified, returns the current defualt value. By default *deafultValue* is *null*.
+If *value* is specified, sets the initial value to the specified value. If *value* is not specified, returns the current default value. By default *defaultValue* is *null*.
 
 option.**reset**()
 
